@@ -1,10 +1,6 @@
 .. Dimensions API Lab documentation master file, created by
    sphinx-quickstart on Fri Nov 22 22:19:45 2019.
 
-.. image:: _static/img/dimensions-header-image-jupyter.png
-   :width: 100%
-   :alt: Dimensions API Homepage https://www.dimensions.ai/dimensions-apis/
-
 
 Welcome to the Dimensions API Lab!
 ==============================================

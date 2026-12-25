@@ -16,7 +16,7 @@ html_title = (
     "API Lab - reusable notebooks for research data analytics - "
     "powered by Dimensions Analytics API"
 )
-html_logo = "_static/img/dimensions-logo@2x.png"
+html_logo = "_static/img/dimensions-logo-light.svg"
 html_favicon = "_static/img/favicon.ico"
 html_show_sphinx = False
 html_show_copyright = False
@@ -57,8 +57,8 @@ html_theme_options = {
         "footer.html",
     ],
     "logo": {
-        "image_light": "_static/img/dimensions-logo@2x.png",
-        "image_dark": "_static/img/dimensions-logo@2x.png",
+        "image_light": "_static/img/dimensions-logo-light.svg",
+        "image_dark": "_static/img/dimensions-logo-dark.svg",
         "alt_text": "Dimensions API Lab",
     },
 }
